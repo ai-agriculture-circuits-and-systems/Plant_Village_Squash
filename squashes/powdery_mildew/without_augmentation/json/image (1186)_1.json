@@ -1,0 +1,220 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 1421856262,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (1186).JPG",
+      "size": 18134,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "UMD_Powd.M 9678.JPG",
+      "pvc_filename": "a9900367-0760-4db0-b78f-400a3bed5863___UMD_Powd.M 9678.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 5179581272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 124,
+      "bbox": [
+        56,
+        205,
+        34,
+        16
+      ]
+    },
+    {
+      "id": 3458396272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 429,
+      "bbox": [
+        12,
+        167,
+        36,
+        53
+      ]
+    },
+    {
+      "id": 2067237272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 238,
+      "bbox": [
+        96,
+        172,
+        20,
+        35
+      ]
+    },
+    {
+      "id": 4285528272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 288,
+      "bbox": [
+        116,
+        149,
+        44,
+        43
+      ]
+    },
+    {
+      "id": 2512574272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 1995,
+      "bbox": [
+        170,
+        19,
+        61,
+        167
+      ]
+    },
+    {
+      "id": 8265805272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 427,
+      "bbox": [
+        144,
+        141,
+        32,
+        31
+      ]
+    },
+    {
+      "id": 9836034272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 448,
+      "bbox": [
+        0,
+        116,
+        34,
+        44
+      ]
+    },
+    {
+      "id": 1097900272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 106,
+      "bbox": [
+        180,
+        132,
+        16,
+        11
+      ]
+    },
+    {
+      "id": 5858026272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 431,
+      "bbox": [
+        32,
+        89,
+        36,
+        43
+      ]
+    },
+    {
+      "id": 2131008272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 119,
+      "bbox": [
+        32,
+        63,
+        21,
+        28
+      ]
+    },
+    {
+      "id": 2124787272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 116,
+      "bbox": [
+        44,
+        48,
+        20,
+        17
+      ]
+    },
+    {
+      "id": 1731868272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 150,
+      "bbox": [
+        80,
+        32,
+        16,
+        21
+      ]
+    },
+    {
+      "id": 8622140272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 187,
+      "bbox": [
+        4,
+        0,
+        38,
+        27
+      ]
+    },
+    {
+      "id": 8356932272,
+      "image_id": 1421856262,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 137,
+      "bbox": [
+        64,
+        0,
+        22,
+        16
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

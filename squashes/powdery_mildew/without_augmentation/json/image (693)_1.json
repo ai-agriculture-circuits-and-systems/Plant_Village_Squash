@@ -1,0 +1,103 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 6624893456,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (693).JPG",
+      "size": 10585,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "UMD_Powd.M 9770.JPG",
+      "pvc_filename": "99d7259d-98af-46e6-aa01-8201bdd6ea3a___UMD_Powd.M 9770.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 7348624463,
+      "image_id": 6624893456,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 1809,
+      "bbox": [
+        51,
+        106,
+        151,
+        132
+      ]
+    },
+    {
+      "id": 4316492463,
+      "image_id": 6624893456,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 426,
+      "bbox": [
+        15,
+        56,
+        17,
+        75
+      ]
+    },
+    {
+      "id": 6404867463,
+      "image_id": 6624893456,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 950,
+      "bbox": [
+        192,
+        3,
+        48,
+        129
+      ]
+    },
+    {
+      "id": 3631990463,
+      "image_id": 6624893456,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 106,
+      "bbox": [
+        52,
+        90,
+        17,
+        17
+      ]
+    },
+    {
+      "id": 1887422463,
+      "image_id": 6624893456,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 180,
+      "bbox": [
+        10,
+        17,
+        20,
+        29
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

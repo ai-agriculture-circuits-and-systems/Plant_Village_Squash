@@ -1,0 +1,90 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 2478770553,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (551).JPG",
+      "size": 18466,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "UMD_Powd.M 0583.JPG",
+      "pvc_filename": "47aa16ab-e3cd-4730-aa49-618342f3dbc2___UMD_Powd.M 0583.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 9821978564,
+      "image_id": 2478770553,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 7868,
+      "bbox": [
+        0,
+        0,
+        256,
+        251
+      ]
+    },
+    {
+      "id": 6990631564,
+      "image_id": 2478770553,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 164,
+      "bbox": [
+        240,
+        128,
+        16,
+        32
+      ]
+    },
+    {
+      "id": 3278298564,
+      "image_id": 2478770553,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 320,
+      "bbox": [
+        243,
+        39,
+        13,
+        50
+      ]
+    },
+    {
+      "id": 5105459564,
+      "image_id": 2478770553,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 192,
+      "bbox": [
+        240,
+        0,
+        16,
+        21
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

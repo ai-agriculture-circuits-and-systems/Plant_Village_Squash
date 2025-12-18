@@ -1,0 +1,220 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 1954209749,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (1222).JPG",
+      "size": 13911,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "MD_Powd.M 0184.JPG",
+      "pvc_filename": "ae534cff-9ee4-4d06-9266-7622057b17b4___MD_Powd.M 0184.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 5815229760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 5079,
+      "bbox": [
+        0,
+        84,
+        209,
+        172
+      ]
+    },
+    {
+      "id": 9184832760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 200,
+      "bbox": [
+        240,
+        232,
+        16,
+        24
+      ]
+    },
+    {
+      "id": 9145545760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 172,
+      "bbox": [
+        164,
+        193,
+        16,
+        16
+      ]
+    },
+    {
+      "id": 9311233760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 205,
+      "bbox": [
+        209,
+        186,
+        26,
+        23
+      ]
+    },
+    {
+      "id": 8798358760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 119,
+      "bbox": [
+        223,
+        153,
+        13,
+        12
+      ]
+    },
+    {
+      "id": 4434982760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 3284,
+      "bbox": [
+        194,
+        58,
+        62,
+        101
+      ]
+    },
+    {
+      "id": 5024502760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 180,
+      "bbox": [
+        0,
+        60,
+        17,
+        18
+      ]
+    },
+    {
+      "id": 3923016760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 372,
+      "bbox": [
+        17,
+        38,
+        35,
+        25
+      ]
+    },
+    {
+      "id": 1897300760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 133,
+      "bbox": [
+        124,
+        36,
+        16,
+        28
+      ]
+    },
+    {
+      "id": 8281490760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 127,
+      "bbox": [
+        188,
+        33,
+        10,
+        23
+      ]
+    },
+    {
+      "id": 2490618760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 169,
+      "bbox": [
+        49,
+        23,
+        26,
+        17
+      ]
+    },
+    {
+      "id": 5447840760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 571,
+      "bbox": [
+        150,
+        0,
+        35,
+        32
+      ]
+    },
+    {
+      "id": 5974326760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 266,
+      "bbox": [
+        72,
+        0,
+        25,
+        28
+      ]
+    },
+    {
+      "id": 9887718760,
+      "image_id": 1954209749,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 114,
+      "bbox": [
+        0,
+        0,
+        17,
+        9
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

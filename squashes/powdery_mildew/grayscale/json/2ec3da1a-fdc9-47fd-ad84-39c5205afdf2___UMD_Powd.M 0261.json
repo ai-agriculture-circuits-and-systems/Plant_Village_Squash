@@ -1,0 +1,103 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 3108494629,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (129).JPG",
+      "size": 16641,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "UMD_Powd.M 0261.JPG",
+      "pvc_filename": "2ec3da1a-fdc9-47fd-ad84-39c5205afdf2___UMD_Powd.M 0261.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3732516639,
+      "image_id": 3108494629,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 561,
+      "bbox": [
+        84,
+        216,
+        38,
+        40
+      ]
+    },
+    {
+      "id": 7323880639,
+      "image_id": 3108494629,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 192,
+      "bbox": [
+        136,
+        236,
+        24,
+        20
+      ]
+    },
+    {
+      "id": 6354622639,
+      "image_id": 3108494629,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 5138,
+      "bbox": [
+        159,
+        143,
+        97,
+        113
+      ]
+    },
+    {
+      "id": 4613437639,
+      "image_id": 3108494629,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 9450,
+      "bbox": [
+        32,
+        0,
+        224,
+        236
+      ]
+    },
+    {
+      "id": 9202085639,
+      "image_id": 3108494629,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 132,
+      "bbox": [
+        170,
+        201,
+        23,
+        19
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

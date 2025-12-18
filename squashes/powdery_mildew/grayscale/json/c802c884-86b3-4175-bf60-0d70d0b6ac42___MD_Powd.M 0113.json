@@ -1,0 +1,103 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 1588815158,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (1402).JPG",
+      "size": 17195,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "MD_Powd.M 0113.JPG",
+      "pvc_filename": "c802c884-86b3-4175-bf60-0d70d0b6ac42___MD_Powd.M 0113.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 6916041170,
+      "image_id": 1588815158,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 18274,
+      "bbox": [
+        0,
+        15,
+        245,
+        238
+      ]
+    },
+    {
+      "id": 3935715170,
+      "image_id": 1588815158,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 110,
+      "bbox": [
+        173,
+        126,
+        12,
+        18
+      ]
+    },
+    {
+      "id": 6606454170,
+      "image_id": 1588815158,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 152,
+      "bbox": [
+        0,
+        38,
+        16,
+        16
+      ]
+    },
+    {
+      "id": 3542196170,
+      "image_id": 1588815158,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 324,
+      "bbox": [
+        32,
+        0,
+        39,
+        16
+      ]
+    },
+    {
+      "id": 7437412170,
+      "image_id": 1588815158,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 139,
+      "bbox": [
+        235,
+        0,
+        16,
+        16
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

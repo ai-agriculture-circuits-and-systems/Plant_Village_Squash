@@ -1,0 +1,103 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "no_augmentation",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "leaf_info": {}
+  },
+  "images": [
+    {
+      "id": 9927845875,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (726).JPG",
+      "size": 18431,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success",
+      "original_filename": "MD_Powd.M 0848.JPG",
+      "pvc_filename": "291a7085-f983-4a37-bf94-b4c007a8663a___MD_Powd.M 0848.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 3178301884,
+      "image_id": 9927845875,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 214,
+      "bbox": [
+        91,
+        242,
+        64,
+        10
+      ]
+    },
+    {
+      "id": 7419564884,
+      "image_id": 9927845875,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 374,
+      "bbox": [
+        156,
+        191,
+        41,
+        59
+      ]
+    },
+    {
+      "id": 4528117884,
+      "image_id": 9927845875,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 469,
+      "bbox": [
+        0,
+        179,
+        33,
+        55
+      ]
+    },
+    {
+      "id": 4894257884,
+      "image_id": 9927845875,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 3704,
+      "bbox": [
+        100,
+        13,
+        140,
+        178
+      ]
+    },
+    {
+      "id": 5998339884,
+      "image_id": 9927845875,
+      "category_id": 2000000025,
+      "segmentation": [],
+      "area": 2952,
+      "bbox": [
+        0,
+        30,
+        83,
+        117
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 2000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}
