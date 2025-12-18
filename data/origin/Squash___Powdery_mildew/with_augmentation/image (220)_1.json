@@ -1,0 +1,113 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 4047566911,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (220).JPG",
+      "size": 16090,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 5479030919,
+      "image_id": 4047566911,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 1017,
+      "bbox": [
+        11,
+        143,
+        46,
+        111
+      ]
+    },
+    {
+      "id": 9594025919,
+      "image_id": 4047566911,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 653,
+      "bbox": [
+        85,
+        184,
+        55,
+        70
+      ]
+    },
+    {
+      "id": 8406695919,
+      "image_id": 4047566911,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 651,
+      "bbox": [
+        131,
+        109,
+        58,
+        88
+      ]
+    },
+    {
+      "id": 4909119919,
+      "image_id": 4047566911,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 441,
+      "bbox": [
+        103,
+        62,
+        20,
+        73
+      ]
+    },
+    {
+      "id": 4917054919,
+      "image_id": 4047566911,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 1234,
+      "bbox": [
+        0,
+        32,
+        67,
+        94
+      ]
+    },
+    {
+      "id": 3227073919,
+      "image_id": 4047566911,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 790,
+      "bbox": [
+        153,
+        45,
+        58,
+        65
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

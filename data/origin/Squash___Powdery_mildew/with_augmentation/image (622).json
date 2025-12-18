@@ -1,0 +1,126 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 9531192902,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (622).JPG",
+      "size": 16262,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1481589910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 131,
+      "bbox": [
+        172,
+        208,
+        20,
+        19
+      ]
+    },
+    {
+      "id": 9157515910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 584,
+      "bbox": [
+        33,
+        184,
+        54,
+        33
+      ]
+    },
+    {
+      "id": 8362492910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 8648,
+      "bbox": [
+        0,
+        0,
+        111,
+        192
+      ]
+    },
+    {
+      "id": 6279493910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 111,
+      "bbox": [
+        219,
+        141,
+        18,
+        15
+      ]
+    },
+    {
+      "id": 5109845910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 130,
+      "bbox": [
+        131,
+        115,
+        8,
+        39
+      ]
+    },
+    {
+      "id": 6882334910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 119,
+      "bbox": [
+        196,
+        111,
+        22,
+        27
+      ]
+    },
+    {
+      "id": 7367224910,
+      "image_id": 9531192902,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 374,
+      "bbox": [
+        164,
+        59,
+        24,
+        43
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}

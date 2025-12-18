@@ -1,0 +1,113 @@
+{
+  "info": {
+    "description": "data",
+    "version": "1.0",
+    "year": 2025,
+    "contributor": "search engine",
+    "source": "augmented",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "images": [
+    {
+      "id": 7979878316,
+      "width": 256,
+      "height": 256,
+      "file_name": "image (904).JPG",
+      "size": 15180,
+      "format": "JPG",
+      "url": "",
+      "hash": "",
+      "status": "success"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 5193987326,
+      "image_id": 7979878316,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 6530,
+      "bbox": [
+        0,
+        0,
+        205,
+        243
+      ]
+    },
+    {
+      "id": 9165425326,
+      "image_id": 7979878316,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 767,
+      "bbox": [
+        188,
+        65,
+        54,
+        72
+      ]
+    },
+    {
+      "id": 9146218326,
+      "image_id": 7979878316,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 123,
+      "bbox": [
+        60,
+        91,
+        9,
+        22
+      ]
+    },
+    {
+      "id": 8742519326,
+      "image_id": 7979878316,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 279,
+      "bbox": [
+        165,
+        16,
+        25,
+        44
+      ]
+    },
+    {
+      "id": 9048862326,
+      "image_id": 7979878316,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 160,
+      "bbox": [
+        81,
+        0,
+        12,
+        26
+      ]
+    },
+    {
+      "id": 2181120326,
+      "image_id": 7979878316,
+      "category_id": 1000000025,
+      "segmentation": [],
+      "area": 128,
+      "bbox": [
+        241,
+        0,
+        14,
+        16
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1000000025,
+      "name": "Powdery_mildew",
+      "supercategory": "Squash"
+    }
+  ]
+}
